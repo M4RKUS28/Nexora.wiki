@@ -15,7 +15,7 @@ npm install
 npm run dev
 ```
 
-## Option 2: 
+## Option 2: Virtual Environment (venv)
 #1 Configure Backend
 First we need to install the node project for code validation
 ```
