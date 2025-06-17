@@ -1,4 +1,4 @@
-# Dev Guids
+[Nexora](https://www.nexora-ai.de/) 
+ | 
+[About](https://www.nexora-ai.de/about)
 
-
-## [How to run it locally](https://github.com/M4RKUS28/Nexora/wiki/How-to-run-locally)
