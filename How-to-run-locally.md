@@ -1,4 +1,4 @@
-#1 Copy .env file
+##Copy .env file
  -> Ask one of our creators to send you the .env file and copy it into the backend directory.
 
 ## Option 1: Docker
